@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:padding="24dp" android:gravity="center_horizontal">
+        <ImageView android:layout_width="88dp" android:layout_height="88dp" android:layout_marginTop="40dp"
+            android:padding="22dp" android:src="@drawable/ic_wallet" android:background="@drawable/bg_chip"
+            android:backgroundTint="?attr/colorPrimary" android:importantForAccessibility="no" />
+        <TextView style="@style/Text.App.Title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Know where your money goes." android:textSize="16sp" android:textColor="@color/muted"
+            android:paddingTop="4dp" android:paddingBottom="28dp" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" android:hint="Email">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" android:hint="Password">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp"
+            android:id="@+id/buttonSignIn" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sign in" />
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp" style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/buttonRegister" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Create account" />
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp" style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/buttonOffline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Continue offline" />
+        <TextView android:id="@+id/textHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="13sp" android:paddingVertical="10dp" android:textColor="@color/muted" android:visibility="gone" android:text="@string/firebase_hint" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+            android:text="@string/author_credit" android:textSize="12sp" android:textColor="@color/muted" />
+    </LinearLayout>
+</ScrollView>

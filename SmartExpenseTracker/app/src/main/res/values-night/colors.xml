@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#80CBC4</color>
+    <color name="on_primary">#00332C</color>
+    <color name="icon_bg">#00695C</color>
+    <color name="primary_container">#0B4F46</color>
+    <color name="on_primary_container">#CFF3EA</color>
+    <color name="secondary">#FFB74D</color>
+    <color name="secondary_container">#4A2C00</color>
+    <color name="on_secondary_container">#FFE7CC</color>
+    <color name="screen_bg">#0E1514</color>
+    <color name="surface_card">#18201F</color>
+    <color name="muted">#9DB0AC</color>
+    <color name="icon_chip">#243432</color>
+</resources>

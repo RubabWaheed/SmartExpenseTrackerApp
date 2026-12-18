@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingTop="8dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="28dp" app:cardElevation="0dp"
+            app:cardBackgroundColor="?attr/colorPrimaryContainer">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="22dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="SPENT THIS MONTH" android:textSize="12sp" android:textStyle="bold"
+                    android:letterSpacing="0.1" android:textColor="?attr/colorOnPrimaryContainer" android:alpha="0.75" />
+                <TextView android:id="@+id/textSpent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="38sp" android:textStyle="bold" android:paddingTop="2dp"
+                    android:textColor="?attr/colorOnPrimaryContainer" />
+                <TextView android:id="@+id/textBudget" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:textColor="?attr/colorOnPrimaryContainer" android:alpha="0.85" />
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:max="100" android:layout_marginTop="16dp" android:layout_marginBottom="14dp"
+                    app:trackThickness="12dp" app:trackCornerRadius="6dp" />
+                <TextView android:id="@+id/textAdvice" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:textStyle="bold" android:textColor="?attr/colorOnPrimaryContainer" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Recent expenses" />
+
+        <TextView android:id="@+id/textEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:padding="32dp" android:textSize="15sp" android:textColor="@color/muted"
+            android:text="Nothing here yet.\nTap + Add expense to log your first one." />
+
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:clipToPadding="false" android:paddingBottom="96dp" />
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/buttonAdd" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end" android:layout_margin="20dp"
+        android:text="Add expense" app:icon="@drawable/ic_add" />
+</FrameLayout>

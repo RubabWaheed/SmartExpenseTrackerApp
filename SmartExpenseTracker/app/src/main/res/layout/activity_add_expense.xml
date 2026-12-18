@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="What did you buy?" android:paddingTop="0dp" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" android:hint="Title (e.g. Lunch at canteen)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" android:hint="Amount (Rs)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Category and date" />
+        <Spinner android:id="@+id/spinnerCategory" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/bg_field" android:paddingHorizontal="8dp" />
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp" style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/buttonDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Date" />
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Extras" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" android:hint="Note (optional)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences|textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp" style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/buttonCamera" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Photograph receipt" />
+        <ImageView android:id="@+id/imageReceipt" android:layout_width="match_parent" android:layout_height="240dp"
+            android:layout_marginTop="12dp" android:scaleType="fitCenter" android:visibility="gone"
+            android:contentDescription="Receipt photo" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSave" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="Save" />
+    </LinearLayout>
+</ScrollView>

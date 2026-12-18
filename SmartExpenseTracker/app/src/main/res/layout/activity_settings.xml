@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Budget" android:paddingTop="0dp" />
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" android:hint="Monthly budget (Rs)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputBudget" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp"
+            android:id="@+id/buttonSaveBudget" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save budget" />
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Appearance" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp" app:cardElevation="0dp" app:strokeWidth="1dp" app:strokeColor="@color/icon_chip">
+            <RadioGroup android:id="@+id/groupTheme" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp">
+                <RadioButton android:id="@+id/themeSystem" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Follow system" />
+                <RadioButton android:id="@+id/themeLight" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Light" />
+                <RadioButton android:id="@+id/themeDark" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Dark" />
+            </RadioGroup>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Account" />
+        <com.google.android.material.button.MaterialButton android:layout_marginTop="8dp" style="?attr/materialButtonOutlinedStyle"
+            android:id="@+id/buttonLogout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Log out" />
+
+        <TextView style="@style/Text.App.Section" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Smart Expense Tracker v1.1"
+            android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/author_credit"
+            android:textSize="13sp" android:textColor="@color/muted" android:paddingTop="2dp" />
+    </LinearLayout>
+</ScrollView>

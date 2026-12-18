@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Expense Tracker</string>
+    <string name="channel_name">Budget alerts</string>
+    <string name="firebase_hint">Cloud login is off until google-services.json is added (see README). Use Continue offline.</string>
+    <string name="author_credit">Designed and developed by Rubab Waheed</string>
+</resources>
